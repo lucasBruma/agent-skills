@@ -34,3 +34,5 @@ Resolve a fix once the current PR head includes it and the relevant checks pass.
 ## Report
 
 Give one concise entry per finding with its link, outcome, evidence, and action. List affected files, checks run, and anything still open.
+
+See the [worked example](references/example.md) for duplicate findings, a false positive, and the evidence needed to close a fix.

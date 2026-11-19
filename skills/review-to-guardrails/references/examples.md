@@ -1,15 +1,13 @@
 # From review to prevention
 
-## Catch unsafe timezone conversions with lint
+## Catch internal package imports with lint
 
-Multiple reviews caught Dayjs instance conversions that could return UTC on iOS Hermes. TypeScript accepted the calls, and Node parsed the localized date strings that Hermes could reject.
+In this fictional example, two changes import `@example/catalog/src/format` directly. The monorepo build resolves the path, but consumers of the published package cannot use it because the export is missing.
 
-An existing ESLint rule could match the two patterns from review, `dayjs(...).tz()` and `dayjs.utc(...).tz()`. The check ran on mobile source and excluded test fixtures. A scan found zero matches in current production code.
+Extend the existing ESLint restrictions for consumer packages to flag imports from `@example/catalog/src/`. Verify that the original import fails and the public import from `@example/catalog` passes. Check existing callers for matches before enforcing the rule.
 
-The old pre-commit hook accepted the calls. With the rule enabled, it blocked the staged versions even when the working copy contained a fix. It accepted calendar formatting and test fixtures.
+## Test a database filter at the query boundary
 
-## Test a database query against the database
+In a fictional warehouse app, a mock returns products from the requested supplier regardless of the query. The test can pass even if the endpoint returns products from another supplier.
 
-A mocked query returned canned sessions regardless of the date filter. The endpoint could return sessions outside the requested day while the test passed.
-
-The integration suite now saves sessions on separate dates, calls the endpoint, and checks which sessions come back. This covers the failure directly. A repository-wide lint rule for database mocks would also flag useful orchestration tests and require exceptions.
+Extend the integration suite to save products from two suppliers, request one supplier, and check the returned products. Keep the check in that suite. A general rule against database mocks would also catch useful tests of unrelated behavior.
