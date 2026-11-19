@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify AI PR Comments"
+  short_description: "Verify AI review findings and focused fixes"
+  default_prompt: "Use $verify-ai-pr-comments on this PR. Verify each distinct finding, fix confirmed bugs, and report the evidence."

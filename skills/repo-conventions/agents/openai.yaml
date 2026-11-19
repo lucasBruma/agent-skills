@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repo Conventions"
+  short_description: "Find and follow existing repository patterns"
+  default_prompt: "Use $repo-conventions to find a comparable flow and its tests before making this change. Explain any necessary deviation."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grill Pragmatic"
+  short_description: "Stress-test plans against real constraints"
+  default_prompt: "Use $grill-pragmatic to stress-test this plan and resolve the key decisions in rounds."
