@@ -12,6 +12,8 @@ Reusable workflows for verifying AI review findings, preventing repeat mistakes,
 | [professional-depth](skills/professional-depth/SKILL.md) | Apply a specialist's methods and validate the work with evidence. |
 | [repo-conventions](skills/repo-conventions/SKILL.md) | Find how a repository handles similar changes and follow the pattern that fits. |
 | [support-debug](skills/support-debug/SKILL.md) | Diagnose a support report, check the affected release, and recommend a priority and next action. |
+| [prove-fix](skills/prove-fix/SKILL.md) | Demonstrate a fix with matched before/after evidence. |
+| [deliver-pr](skills/deliver-pr/SKILL.md) | Open or update a PR with evidence and follow the requested checks and reviews. |
 
 ## Install
 
@@ -39,5 +41,9 @@ See how one reproduction can settle two bot comments about a broken CSV export. 
 ### Follow an existing repository pattern
 
 > Use $repo-conventions for this change. Find an equivalent flow and its tests before editing, then explain any necessary deviation.
+
+### Take a support report through review
+
+> Use $support-debug to investigate this report. Once I approve the fix, use $prove-fix to show the same case before and after. Use $deliver-pr to open the PR with the evidence and follow the configured reviewers.
 
 The catalog format was inspired by [GMaiolo/skills](https://github.com/GMaiolo/skills).
