@@ -15,6 +15,8 @@ Find the first point where behavior diverges from expectations. If the cause is 
 
 Keep shared systems read-only. Require explicit authorization for production database reads and use the approved read-only target, exact filters, minimal projections and strict limits. Scope access to each system separately. Document blocked evidence and finish the checks you can run. Keep customer identifiers, raw payloads and signed attachment URLs out of reusable artifacts and public output.
 
-Report the **finding and confidence**, priority and rationale, likely owner or unknown, evidence and checks, fix or release status, and the proposed fix or next check. Label evidence as reported, observed, locally reproduced or inferred. Limit local conclusions to the conditions you reproduced.
+Keep the report concise. Lead with **finding and confidence**, then **priority and rationale**, likely **owner** or unknown, evidence and checks, fix or release status, and the proposed fix or next check. Label evidence as reported, observed, locally reproduced or inferred. Limit local conclusions to the conditions you reproduced.
 
-When a fix is authorized, follow repository conventions and verify the original trigger, affected journey and relevant variants before reporting success. Honor any requested review of the proposal before editing. Treat fixes, ticket changes, external replies, publication and deployment as separately scoped actions.
+For an authorized fix, follow repository conventions and use the available verification workflow. Check each distinct report’s trigger, affected journey and relevant variants. Reproduce the original behavior when possible and capture matched before/after evidence. If proposal approval was requested, get it before editing.
+
+For requested PR delivery or follow-up, use the available PR workflow and include the verification evidence. Treat edits, ticket changes, external replies, pushes and deployments as separately scoped actions.
