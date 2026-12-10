@@ -11,6 +11,7 @@ Reusable workflows for verifying AI review findings, preventing repeat mistakes,
 | [grill-pragmatic](skills/grill-pragmatic/SKILL.md) | Stress-test a design against real constraints and settle decisions in rounds. |
 | [professional-depth](skills/professional-depth/SKILL.md) | Apply a specialist's methods and validate the work with evidence. |
 | [repo-conventions](skills/repo-conventions/SKILL.md) | Find how a repository handles similar changes and follow the pattern that fits. |
+| [support-debug](skills/support-debug/SKILL.md) | Diagnose a support report, check the affected release, and recommend a priority and next action. |
 
 ## Install
 
